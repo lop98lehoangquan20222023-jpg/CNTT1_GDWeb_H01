@@ -48,6 +48,7 @@ logo {
 /* ===== Mục 4.5: Box Model và Position ===== */
 
 .container {
+  position: relative;
   width: 92%;
   max-width: 1200px;
   align-items: center;
@@ -62,7 +63,7 @@ logo {
 }
 
 .banner-wrap {
-  position: absolute;
+  position: relative;
   bottom: 1rem;
   left: 1rem;
 }

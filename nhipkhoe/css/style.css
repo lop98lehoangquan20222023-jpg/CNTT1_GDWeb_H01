@@ -45,7 +45,7 @@ logo {
   text-decoration: none;
 }
 
-/* ===== Mục 4.5: Box Model và Position ===== */
+
 
 .container {
   position: relative;
@@ -299,3 +299,66 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+/* Nhịp Khỏe Gym – style.css. Viết tại các chỗ HOAN_THIEN, sửa tại SUA_LOI. Phần "Có sẵn" không cần sửa. */
+/* PHA_2 */
+/* --- Quy tắc gốc: điện thoại (dưới 768px) --- */
+
+/* Ảnh co giãn, giữ tỉ lệ */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Header: xếp dọc, kéo hết chiều ngang */
+.header-inner {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.main-nav ul {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.logo,
+.header-inner .btn-cta {
+  text-align: center;
+}
+
+/* Thống kê: xếp dọc, mỗi ô rộng hết khung */
+.stats {
+  flex-direction: column;
+}
+
+.stat {
+  flex: none;
+}
+
+/* Thẻ: .card đã có flex-basis: 100% ở trên nên không cần viết lại */
+
+/* --- Từ 768px --- */
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .stats {
+    flex-direction: row;
+  }
+
+  .stat {
+    flex: 1;
+  }
+
+  .card {
+    flex-basis: 48%;
+  }
+}
+
+/* --- Từ 1024px --- */
+@media (min-width: 1024px) {
+  .card {
+    flex-basis: 23%;
+  }
+}
